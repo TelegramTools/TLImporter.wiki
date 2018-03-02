@@ -15,4 +15,4 @@ Open the file using an editor of your choice. Your exported txt file will look s
 
 In our example, the conversation is between *ferferga* and *Diego Velázquez*. Take note of the **exact** names of the people involved in your conversation (including accent marks, spaces...), you will need them later.
 
-# Time to import your chats! Go to [Part 2!](https://github.com/ferferga/TLImporter/wiki/Using-Telegram-Chat-Importer)
+# Time to import your chats! Go to [Part 2!](https://github.com/ferferga/TLImporter/wiki/Importing-chats)
