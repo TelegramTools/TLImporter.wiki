@@ -13,6 +13,6 @@ Those messages are the ones that you are going to import into Telegram | Open th
 Open the file using an editor of your choice. Your exported txt file will look something like this:
 ![](https://github.com/ferferga/TLImporter/raw/master/images/txt.PNG)
 
-In our example, the conversation is between *ferferga* and *Diego Velázquez*. Take note of the **exact** names of the people involved in the conversation (including accent marks, spaces...), you will need them later.
+In our example, the conversation is between *ferferga* and *Diego Velázquez*. Take note of the **exact** names of the people involved in your conversation (including accent marks, spaces...), you will need them later.
 
 # Time to import your chats! Go to [Part 2!](https://github.com/ferferga/TLImporter/wiki/Using-Telegram-Chat-Importer)
