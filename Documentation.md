@@ -6,5 +6,5 @@
 
 ### Other resources
 
-* [How to build from the sources]()
+* [How to build from the sources](https://github.com/ferferga/TLImporter/wiki/How-to-build-from-the-sources)
 * [FAQ: Frequently Asked Questions]()
