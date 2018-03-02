@@ -10,9 +10,9 @@ Those messages are the ones that you are going to import into Telegram | Open th
 
 **Take in mind that is only possible to import messages and NOT media in Telegram Chat Importer. Media (such as photos, voice notes...) are not supported in txt files. That's why WhatsApp doesn't export them and Telegram Chat Importer can't take care of them.**
 
-Your exported txt file will look something like this:
+Open the file using an editor of your choice. Your exported txt file will look something like this:
 ![](https://github.com/ferferga/TLImporter/raw/master/images/txt.PNG)
 
-In this case, the conversation is between *ferferga* and *Diego Velázquez*. Take note of the **exact** names of the people involved in the conversation (including accent marks, spaces...), you will need them later. In this case, we will need to remember *Diego Velázquez* and *ferferga* (without the colon, **:**)
+In this case, the conversation is between *ferferga* and *Diego Velázquez*. Take note of the **exact** names of the people involved in the conversation (including accent marks, spaces...), you will need them later. In this case, we will need to take note of *Diego Velázquez* and *ferferga*.
 
 # Time to import your chats! Go to [Part 2!](https://github.com/ferferga/TLImporter/wiki/Using-Telegram-Chat-Importer)
