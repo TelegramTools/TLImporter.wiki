@@ -1,4 +1,4 @@
-## This is an index of the full documentation of Telegram Chat Importer
+# Index
 
 ### Using Telegram Chat Importer
 1. [Step One: Getting your chats from third party services](https://github.com/ferferga/TLImporter/wiki/Getting-your-chats-from-third-party-services)
