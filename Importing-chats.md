@@ -23,8 +23,8 @@ The app will also ask you if you want to import another txt file. If you do, the
 
 If you don't, the app will clear the users data from your disk and will say yo Goodbye :)
 
-As you can see, the process is really easy and straightforward (besides being in a command-line, don't be scared about that!)
+As you can see, the process is really easy and straightforward (besides being in a command-line, don't be scared about that!).
 
-Thank you very much for using Telegram Chat Importer!
+**Thank you very much for using Telegram Chat Importer!**
 
-(In construction)
+Any issue, or question, please [open a new issue](https://github.com/ferferga/TLImporter/issues/new). Describe the steps you did before getting an issue, or a precise description of what you really want to do, in case you get lost. Otherwise, I won't be able to help you.
