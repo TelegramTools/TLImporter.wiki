@@ -10,6 +10,6 @@ Those limits doesn't have anything to do with spam limitations and you won't be 
 
 Therefore, it is somewhat temporary.
 
-*Q: How do I report bugs, do questions...?*
+**Q: How do I report bugs, do questions...?**
 
 Any issue, or question, please [open a new issue](https://github.com/ferferga/TLImporter/issues/new). Describe the steps you did before getting an issue, or a precise description of what you really want to do, in case you get lost. Otherwise, I won't be able to help you.
