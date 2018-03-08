@@ -16,3 +16,5 @@ Open the file using an editor of your choice. Your exported txt file will look s
 In our example, the conversation is between *ferferga* and *Diego Velázquez*. Take note of the **exact** names of the people involved in your conversation (including accent marks, spaces...), you will need them later.
 
 # Time to import your chats! Go to [Part 2!](https://github.com/ferferga/TLImporter/wiki/Importing-chats)
+
+*You might want to read [Before starting](https://github.com/ferferga/TLImporter/wiki/Before-starting) wiki page before going to Step 2, as it has some tips and tricks that might be useful*
