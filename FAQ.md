@@ -16,4 +16,4 @@ Telegram Chat Importer will take care of that automatically. It will report you 
 
 **Q: How do I report bugs, do questions...?**
 
-Any issue, or question, please [open a new issue](https://github.com/ferferga/TLImporter/issues/new). Describe the steps you did before getting an issue, or a precise description of what you really want to do, in case you get lost. Otherwise, I won't be able to help you.
+Any issue, or question, please [open a new issue](https://github.com/TelegramTools/TLImporter/issues/new). Describe the steps you did before getting an issue, or a precise description of what you really want to do, in case you get lost. Otherwise, I won't be able to help you.
