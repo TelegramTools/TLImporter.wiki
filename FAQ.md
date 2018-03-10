@@ -8,7 +8,11 @@ In order to prevent excesive stress on their systems, spammers, flooders and oth
 
 Those limits doesn't have anything to do with spam limitations and you won't be banned and anything like that! Think of it as a traffic light in a traffic jam. If there is too much traffic in your lane and there is a traffic jam in the rest of the lanes, they will close your lane so that the cars in other lanes can continue to circulate as well. Once the traffic normalizes in all the lanes, the traffic will return to normal.
 
-Therefore, it is somewhat temporary.
+Therefore, it is something temporary.
+
+**Q: What happens if I get flood limited while importing a chat?**
+
+Telegram Chat Importer will take care of that automatically. It will report you the following message: *Flood limits reached. Waiting for 00:05:20. The app will resume it's tasks automatically*. So, whenever you are flood limited, you don't need to worry: Telegram Chat Importer will take care of that itself.
 
 **Q: How do I report bugs, do questions...?**
 
