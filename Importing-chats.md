@@ -1,27 +1,32 @@
-1. Unzip and open TLImporter.exe. Now, you will need to login two Telegram accounts, where the conversations will be imported. Be ready to ask for your partner's phone and security code:
+1. Unzip and open TLImporter.exe. Read the displayed information and confirm it. Now, you will be asked to log in into Telegram:
 
 ![](https://raw.githubusercontent.com/TelegramTools/TLImporter/master/images/Step1.PNG)
 
-2. Drag-and-drop the txt file, or type the path of it inside the Console:
+2. Choose between importing into your Telegram's "Saved Messages" or using the 1:1 format. "N", and you will import the chat inside your Telegram's "Saved Messages". "Y", and you will be asked to log in inside your partner's Telegram account. 
 
 ![](https://raw.githubusercontent.com/TelegramTools/TLImporter/master/images/Step2.PNG)
 
-3. Now, this is the part we mentioned in Part One of this documentation! Remember the names? Now, you must type them:
+3. In this tutorial, we will see how to import a chat into my "Saved messages", as using the 1:1 format requires exactly the same procedures, there are no differences. 
+
+You will be asked to Drag-and-drop the txt file, or type the path of it inside the Console. Be sure that it doesn't contain any spaces. This is the important thing we mentioned in Part One of this documentation: Remember the names? Now, you must type them *EXACTLY* as they appear in the TXT file. If they contain emojis or are difficult to remember, copy and paste them directly from the TXT file:
 
 ![](https://raw.githubusercontent.com/TelegramTools/TLImporter/master/images/Step3.PNG)
 
-As you can see, the app will count how many messages each of you has. Just for the sake of curiosity (also, you can use them to know how much the importing process will take :P).
-Here is another option: *Do you want to upload the TXT file used?* As it says, saying "yes" will attach the used TXT file to the conversation with your partner.
-
-4. Now confirm the process, and you are good to go!
+As you can see, the app will count how many messages each of you has. Just for the sake of curiosity (also, you can use them to estimate how much the importing process will take :P).
 
 ![](https://raw.githubusercontent.com/TelegramTools/TLImporter/master/images/Step4.PNG)
 
+Here you are asked another thing: *Do you want to upload the TXT file used?* If "yes", it will attach the TXT file you are going to import into Telegram as well.
+
+4. Now confirm the process, and you are good to go! You will have a fancy progress bar with the detailed progress of the import.
+
+![](https://raw.githubusercontent.com/TelegramTools/TLImporter/master/images/Step5.PNG)
+
 5. When the process finishes, you will receive a *SUCCESS!* message, so don't worry. 
 
-The app will also ask you if you want to import another txt file. If you do, the app will ask you if you want to use the same accounts you used before, only the *User's 1* account, or only the *User's 2* account.
+The app will also ask you if you want to import another txt file. If you do, the app will ask you if you want to use the same accounts you used before, only your account *(User's 1)* account, or if you want to use your partner's *(User's 2)* account.
 
-If you don't, the app will clear the users data from your disk and will say yo Goodbye :)
+If you don't, the app will clear the users data from your disk and will say you Goodbye :)
 
 As you can see, the process is really easy and straightforward (besides being in a command-line, don't be scared about that!).
 
