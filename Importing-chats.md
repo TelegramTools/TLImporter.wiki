@@ -1,26 +1,28 @@
 1. Unzip and open TLImporter.exe. Read the displayed information and confirm it. Now, you will be asked to log in into Telegram:
 
-![](https://raw.githubusercontent.com/TelegramTools/TLImporter/master/images/Step1.PNG)
+![](https://raw.githubusercontent.com/TelegramTools/TLImporter/python/images/Step1.PNG)
 
-2. Choose between importing into your Telegram's "Saved Messages" or using the 1:1 format. "N", and you will import the chat inside your Telegram's "Saved Messages". "Y", and you will be asked to log in inside your partner's Telegram account. 
+2. Choose between importing into your Telegram's "Saved Messages" or using the 1:1 format. "N", and you will import the chat inside your Telegram's "Saved Messages". "Y", and you will be asked to log in inside your partner's Telegram account.
 
-![](https://raw.githubusercontent.com/TelegramTools/TLImporter/master/images/Step2.PNG)
+**New in 3.0: You can choose to use the new's "Secret Mode" if you want more security while passing the credentials. Read [here](https://github.com/TelegramTools/TLImporter/wiki/Using-Telegram-Tools'-Secret-Mode) to know more about it.**
+
+![](https://raw.githubusercontent.com/TelegramTools/TLImporter/python/images/Step2.PNG)
 
 3. In this tutorial, we will see how to import a chat into my "Saved messages", as using the 1:1 format requires exactly the same procedures, there are no differences. 
 
 You will be asked to Drag-and-drop the txt file, or type the path of it inside the Console. Be sure that it doesn't contain any spaces. This is the important thing we mentioned in Part One of this documentation: Remember the names? Now, you must type them *EXACTLY* as they appear in the TXT file. If they contain emojis or are difficult to remember, copy and paste them directly from the TXT file:
 
-![](https://raw.githubusercontent.com/TelegramTools/TLImporter/master/images/Step3.PNG)
+![](https://raw.githubusercontent.com/TelegramTools/TLImporter/python/images/Step3.PNG)
 
 As you can see, the app will count how many messages each of you has. Just for the sake of curiosity (also, you can use them to estimate how much the importing process will take :P).
 
-![](https://raw.githubusercontent.com/TelegramTools/TLImporter/master/images/Step4.PNG)
+![](https://raw.githubusercontent.com/TelegramTools/TLImporter/python/images/Step4.PNG)
 
 Here you are asked another thing: *Do you want to upload the TXT file used?* If "yes", it will attach the TXT file you are going to import into Telegram as well.
 
 4. Now confirm the process, and you are good to go! You will have a fancy progress bar with the detailed progress of the import.
 
-![](https://raw.githubusercontent.com/TelegramTools/TLImporter/master/images/Step5.PNG)
+![](https://raw.githubusercontent.com/TelegramTools/TLImporter/python/images/Step5.PNG)
 
 5. When the process finishes, you will receive a *SUCCESS!* message, so don't worry. 
 
