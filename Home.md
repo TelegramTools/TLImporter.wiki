@@ -9,4 +9,4 @@
 * [FAQ: Frequently Asked Questions](https://github.com/TelegramTools/TLImporter/wiki/FAQ)
 * [Before starting](https://github.com/TelegramTools/TLImporter/wiki/Before-starting)
 * [Using Telegram Tool's Secret Mode](https://github.com/TelegramTools/TLImporter/wiki/Using-Telegram-Tools'-Secret-Mode)
-* [Undo the changes of TLImporter]()
+* [Undo the changes of TLImporter](https://github.com/TelegramTools/TLImporter/wiki/Undo-the-changes-of-TLImporter)
