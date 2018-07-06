@@ -20,6 +20,10 @@ As you can see, the app will count how many messages each of you has. Just for t
 
 Here you are asked another thing: *Do you want to upload the TXT file used?* If "yes", it will attach the TXT file you are going to import into Telegram as well.
 
+**New in 3.0: You can choose between different settings. All the settings are well explained inside the app. All you have to do is use the commands and you can explore the different menus of TLImporter:**
+
+![](https://raw.githubusercontent.com/TelegramTools/TLImporter/python/images/Settings.PNG)
+
 4. Now confirm the process, and you are good to go! You will have a fancy progress bar with the detailed progress of the import.
 
 ![](https://raw.githubusercontent.com/TelegramTools/TLImporter/python/images/Step5.PNG)
