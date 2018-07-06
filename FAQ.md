@@ -1,6 +1,6 @@
 **Q: Why is Telegram Chat Importer (TLImporter) slow?**
 
-Telegram Chat Importer can be a bit slow in really huge files. I couldn't find a more reliable and widely tested than TLSharp for using in TLImporter, and, although is good wrapper for connecting to Telegram API, is far from perfect. I will keep exploring other solutions in order to achieve a better speed. However, Telegram has its own flood limitations that will limit the speed of this process, and I don't think that this could be done much faster than nowadays.
+Telegram has its own flood limitations that will limit the speed of this process. Also, your connection might be a huge bottleneck.
 
 **Q: What are those flood limits?**
 
