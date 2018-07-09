@@ -1,0 +1,3 @@
+If you want to make customisations or modify the sources, make sure that you replace the `apiID`, `apiHash` and `password` variables in your own script. Read instructions [here](https://core.telegram.org/api/obtaining_api_id) for getting the `apiID` and `apihash` variables of Telegram.
+
+Remember that you need to use the same `password` variable in the **listener** app and in TLSecret, otherwise encryption will fail.
