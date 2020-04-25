@@ -17,3 +17,11 @@ You can always check the source code of the apps to check how TLSecret is implem
 * The file is decrypted by the "listening" app, and the AuthKey and server details are loaded into the RAM of your computer, so no traces are left in the disk. If you close the app, you will lose access to your partner's account.
 
 * After all the required data is loaded into the RAM, the connection can be established succesfully and you can continue as normal.
+
+# Demo
+
+Here you have a live demonstration of the Secret Mode working with TLMerger:
+
+<p align="center">
+  <img src="https://github.com/TelegramTools/TLSecret/raw/master/images/secret_mode-demo.webp">
+</p>
