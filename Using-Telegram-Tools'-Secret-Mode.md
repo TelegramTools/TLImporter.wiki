@@ -1,4 +1,4 @@
-Since version 3.0, and inside all the future Telegram Tools apps going forward that require the authentication in Telegram of two users, you will be able to use what I called the "Secret Mode". This enables the partner user to have a greater control over his Telegram's session and the authentication.
+Since version 3.0, and inside all the future Telegram Tools apps going forward that require the authentication of two Telegram users, you will be able to use what I called the "Secret Mode". This enables the partner user to have a greater control over his Telegram's session and the authentication.
 
 # How to use it?
 
